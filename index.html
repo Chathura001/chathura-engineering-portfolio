@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- SEO Metadata -->
+  <title>Chathura Jayasekara | Electrical &amp; Electronic Engineering Portfolio</title>
+  <meta name="description" content="Personal engineering portfolio of Chathura Jayasekara, BSc (Hons) Electrical and Electronic Engineering undergraduate at South Eastern University of Sri Lanka. Embedded systems, IoT, robotics, PCB design, and networking.">
+  <meta name="keywords" content="Chathura Jayasekara, Electrical and Electronic Engineering, Embedded Systems, IoT, ESP32, Arduino, KiCad, Altium Designer, Robotics, SEUSL">
+  <meta name="author" content="Chathura Jayasekara">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph Metadata (for link previews on LinkedIn, etc.) -->
+  <meta property="og:title" content="Chathura Jayasekara | Electrical &amp; Electronic Engineering Portfolio">
+  <meta property="og:description" content="BSc (Hons) Electrical &amp; Electronic Engineering undergraduate at South Eastern University of Sri Lanka. Projects in Robotics, IoT, and Embedded Systems.">
+  <meta property="og:type" content="website">
+
+  <!-- Separate CSS Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Accessibility: Skip link lets keyboard users jump straight to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Site Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Chathura Jayasekara Home">
+        <span class="brand-mark" aria-hidden="true">CJ</span>
+        <span class="brand-text">Chathura Jayasekara</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+        <span class="hamburger-line" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#leadership" class="nav-link">Leadership</a></li>
+          <li><a href="#activities" class="nav-link">Activities</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- 1. HOME / HERO SECTION -->
+    <section id="home" class="hero section" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Electrical &amp; Electronic Engineering Undergraduate</p>
+          <h1 id="hero-heading" class="hero-title">
+            Hi, I&rsquo;m <span class="text-accent">Chathura Jayasekara</span>
+          </h1>
+          <p class="hero-subtitle">
+            BSc (Hons) Electrical and Electronic Engineering student at
+            <strong>South Eastern University of Sri Lanka</strong> (2023&ndash;Present),
+            focused on embedded systems, IoT, robotics, PCB design, and computer networking.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a
+              href="https://www.linkedin.com/in/chathura-jayasekara-63bba5281"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-outline"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              LinkedIn
+            </a>
+            <!-- Replace "#" with your GitHub profile URL when ready -->
+            <button
+              type="button"
+              class="btn btn-outline btn-disabled"
+              aria-disabled="true"
+              title="GitHub profile URL not yet added"
+            >
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+              </svg>
+              GitHub (Coming Soon)
+            </button>
+
+            <!--
+              CV Download Button:
+              Currently hidden because no public CV file is in assets/documents/.
+              When you add your CV (e.g. assets/documents/Chathura_Jayasekara_CV.pdf),
+              uncomment the link below:
+              <a href="assets/documents/Chathura_Jayasekara_CV.pdf" download class="btn btn-outline">Download CV</a>
+            -->
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="profile-frame">
+            <img
+              src="assets/images/profile.jpg"
+              alt="Portrait of Chathura Jayasekara, Electrical and Electronic Engineering undergraduate"
+              class="profile-image"
+              width="360"
+              height="360"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">About Me</p>
+          <h2 id="about-heading" class="section-title">Engineering Background &amp; Focus</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card card">
+            <p>
+              I am an undergraduate pursuing a <strong>BSc (Hons) in Electrical and Electronic Engineering</strong>
+              at <strong>South Eastern University of Sri Lanka</strong> (2023&ndash;Present). My academic and hands-on
+              work bridges hardware design, embedded firmware, IoT connectivity, circuit simulation, and networking.
+            </p>
+            <p>
+              Alongside my studies and industrial training experiences at <strong>Tudawe Engineering Services (Pvt) Ltd</strong>
+              and <strong>Cargills (Ceylon) PLC</strong>, I actively contribute to student engineering and media communities
+              including the Agni Robotics Society, IEEE, SEDS AGNI, and the AGNI EDGE Media Club.
+            </p>
+          </div>
+
+          <dl class="quick-facts card" aria-label="Quick profile summary">
+            <div class="fact-item">
+              <dt>Degree</dt>
+              <dd>BSc Hons Electrical &amp; Electronic Engineering</dd>
+            </div>
+            <div class="fact-item">
+              <dt>University</dt>
+              <dd>South Eastern University of Sri Lanka</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Timeline</dt>
+              <dd>2023 &ndash; Present</dd>
+            </div>
+            <div class="fact-item">
+              <dt>Focus Areas</dt>
+              <dd>Embedded Systems, IoT, Robotics, PCB Design &amp; Networking</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS SECTION -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Technical Toolkit</p>
+          <h2 id="skills-heading" class="section-title">Engineering Skills</h2>
+        </div>
+
+        <!-- Interactive Category Filter (powered by js/main.js) -->
+        <div class="filter-bar" role="group" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter-btn" data-filter="programming" aria-pressed="false">Programming</button>
+          <button type="button" class="filter-btn" data-filter="hardware" aria-pressed="false">Embedded &amp; IoT</button>
+          <button type="button" class="filter-btn" data-filter="pcb" aria-pressed="false">PCB &amp; Simulation</button>
+          <button type="button" class="filter-btn" data-filter="networking" aria-pressed="false">Networking</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card card" data-category="programming">
+            <h3>Programming Languages</h3>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">C++</li>
+              <li class="tag">Embedded C</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card" data-category="hardware">
+            <h3>Embedded Platforms &amp; IoT</h3>
+            <ul class="tag-list">
+              <li class="tag">ESP32</li>
+              <li class="tag">Arduino</li>
+              <li class="tag">Raspberry Pi</li>
+              <li class="tag">IoT</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card" data-category="pcb">
+            <h3>PCB Design &amp; Simulation</h3>
+            <ul class="tag-list">
+              <li class="tag">KiCad</li>
+              <li class="tag">Altium Designer</li>
+              <li class="tag">MATLAB/Simulink</li>
+              <li class="tag">LTspice</li>
+            </ul>
+          </article>
+
+          <article class="skill-card card" data-category="networking">
+            <h3>Networking</h3>
+            <ul class="tag-list">
+              <li class="tag">TCP/IP</li>
+              <li class="tag">Cisco Packet Tracer</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="section section-alt" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Engineering Work</p>
+          <h2 id="projects-heading" class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card card">
+            <div class="project-media">
+              <img
+                src="assets/images/robot-project.jpg"
+                alt="Autonomous Pick and Place Robot hardware prototype"
+                loading="lazy"
+                width="600"
+                height="380"
+              >
+              <span class="status-badge status-ongoing">Ongoing</span>
+            </div>
+            <div class="project-body">
+              <h3>Autonomous Pick and Place Robot</h3>
+              <p>
+                Ongoing robotics project focused on autonomous object handling and pick-and-place
+                operation using embedded control and hardware integration.
+              </p>
+              <ul class="tag-list" aria-label="Project focus areas">
+                <li class="tag">Robotics</li>
+                <li class="tag">Embedded Systems</li>
+                <li class="tag">Ongoing</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card card">
+            <div class="project-media">
+              <img
+                src="assets/images/smart-parking.jpg"
+                alt="IoT Based Smart Parking System prototype"
+                loading="lazy"
+                width="600"
+                height="380"
+              >
+              <span class="status-badge status-completed">IoT System</span>
+            </div>
+            <div class="project-body">
+              <h3>IoT Based Smart Parking System</h3>
+              <p>
+                Internet of Things (IoT) smart parking solution designed to monitor parking slot
+                availability and communicate real-time status data.
+              </p>
+              <ul class="tag-list" aria-label="Project technologies">
+                <li class="tag">IoT</li>
+                <li class="tag">Embedded Systems</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card card">
+            <div class="project-media">
+              <img
+                src="assets/images/rgb-detection.png"
+                alt="RGB Colour Detection System powered by ESP32"
+                loading="lazy"
+                width="600"
+                height="380"
+              >
+              <span class="status-badge status-completed">ESP32</span>
+            </div>
+            <div class="project-body">
+              <h3>RGB Colour Detection System powered by ESP32</h3>
+              <p>
+                Embedded colour sensing and classification system built around the ESP32
+                microcontroller to detect and process RGB colour values.
+              </p>
+              <ul class="tag-list" aria-label="Project technologies">
+                <li class="tag">ESP32</li>
+                <li class="tag">Embedded C</li>
+                <li class="tag">Sensors</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPERIENCE SECTION -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Industry Exposure</p>
+          <h2 id="experience-heading" class="section-title">Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item card">
+            <div class="timeline-meta">
+              <span class="timeline-date">Aug &ndash; Nov 2025</span>
+            </div>
+            <h3>Tudawe Engineering Services (Pvt) Ltd</h3>
+            <p class="timeline-subtitle">Industrial Engineering Experience</p>
+          </article>
+
+          <article class="timeline-item card">
+            <div class="timeline-meta">
+              <span class="timeline-date">Sep &ndash; Nov 2024</span>
+            </div>
+            <h3>Cargills (Ceylon) PLC</h3>
+            <p class="timeline-subtitle">Industrial Experience</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. EDUCATION SECTION -->
+    <section id="education" class="section section-alt" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Academic Background</p>
+          <h2 id="education-heading" class="section-title">Education</h2>
+        </div>
+
+        <article class="education-card card">
+          <div class="timeline-meta">
+            <span class="timeline-date">2023 &ndash; Present</span>
+          </div>
+          <h3>BSc (Hons) Electrical and Electronic Engineering</h3>
+          <p class="education-school">South Eastern University of Sri Lanka</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 7. CERTIFICATIONS SECTION -->
+    <section id="certifications" class="section" aria-labelledby="certifications-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Credentials</p>
+          <h2 id="certifications-heading" class="section-title">Certifications</h2>
+        </div>
+
+        <div class="card empty-state-card">
+          <h3>Verified Certifications</h3>
+          <p>
+            Verified certificates and technical credentials will be listed here as they are added
+            to the portfolio.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. LEADERSHIP SECTION -->
+    <section id="leadership" class="section section-alt" aria-labelledby="leadership-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Community &amp; Roles</p>
+          <h2 id="leadership-heading" class="section-title">Leadership &amp; Memberships</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="role-card card">
+            <h3>Agni Robotics Society</h3>
+            <p class="role-title">Batch Coordinator</p>
+          </article>
+
+          <article class="role-card card">
+            <h3>IEEE</h3>
+            <p class="role-title">Member</p>
+          </article>
+
+          <article class="role-card card">
+            <h3>SEDS AGNI</h3>
+            <p class="role-title">Member</p>
+          </article>
+
+          <article class="role-card card">
+            <h3>IEEE SEUSL Editing Team</h3>
+            <p class="role-title">Volunteer</p>
+          </article>
+
+          <article class="role-card card">
+            <h3>AGNI EDGE Media Club</h3>
+            <p class="role-title">Photographer and Editor</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. ACTIVITIES SECTION -->
+    <section id="activities" class="section" aria-labelledby="activities-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Co-Curricular Involvement</p>
+          <h2 id="activities-heading" class="section-title">Activities</h2>
+        </div>
+
+        <div class="cards-grid activities-grid">
+          <article class="card">
+            <h3>Robotics &amp; Space Societies</h3>
+            <p>
+              Active involvement in student robotics and space engineering communities through
+              <strong>Agni Robotics Society</strong> and <strong>SEDS AGNI</strong>.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>IEEE Student Branch Engagement</h3>
+            <p>
+              Contributing as an <strong>IEEE Member</strong> and volunteering with the
+              <strong>IEEE SEUSL Editing Team</strong>.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Photography &amp; Media Production</h3>
+            <p>
+              Capturing and editing visual media for university events and initiatives as a
+              Photographer and Editor at <strong>AGNI EDGE Media Club</strong>.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. CONTACT SECTION -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-tag">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Contact</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card">
+            <h3>Connect with Chathura</h3>
+            <p>
+              Interested in collaborating on embedded systems, IoT, robotics, or engineering
+              projects? Connect directly via LinkedIn or use the message preview form.
+            </p>
+
+            <div class="contact-links">
+              <a
+                href="https://www.linkedin.com/in/chathura-jayasekara-63bba5281"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                </svg>
+                Connect on LinkedIn
+              </a>
+
+              <button
+                type="button"
+                class="btn btn-outline btn-disabled"
+                aria-disabled="true"
+                title="GitHub profile URL not yet added"
+              >
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                  <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5c.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34c-.46-1.16-1.11-1.47-1.11-1.47c-.91-.62.07-.6.07-.6c1 .07 1.53 1.03 1.53 1.03c.87 1.52 2.34 1.07 2.91.83c.09-.65.35-1.09.63-1.34c-2.22-.25-4.55-1.11-4.55-4.92c0-1.11.38-2 1.03-2.71c-.1-.25-.45-1.29.1-2.64c0 0 .84-.27 2.75 1.02c.79-.22 1.65-.33 2.5-.33c.85 0 1.71.11 2.5.33c1.91-1.29 2.75-1.02 2.75-1.02c.55 1.35.2 2.39.1 2.64c.65.71 1.03 1.6 1.03 2.71c0 3.82-2.34 4.66-4.57 4.91c.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z"/>
+                </svg>
+                GitHub (Coming Soon)
+              </button>
+            </div>
+          </div>
+
+          <!-- Static client-side validated form (no database or paid backend) -->
+          <form class="contact-form card" id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" required autocomplete="name" placeholder="Your name">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" required autocomplete="email" placeholder="you@example.com">
+            </div>
+
+            <div class="form-group">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Validate Message</button>
+            <p class="form-note">
+              Note: This static portfolio has no backend database. Submitting validates your message locally; please reach out on LinkedIn to send directly.
+            </p>
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Chathura Jayasekara. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Separate Vanilla JavaScript File -->
+  <script src="js/main.js"></script>
+</body>
+</html>
